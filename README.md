@@ -26,3 +26,10 @@ This repository contains assignment submissions for the *Integrated Intelligent 
 - **Main Notebook:** [`Assignment3/L03_Body_Motion_Problem_Tutorial.ipynb`](Assignment3/L03_Body_Motion_Problem_Tutorial.ipynb)
 - **Detailed Overview:** [`Assignment3/README.md`](Assignment3/README.md)
 - **Status:** Complete (Part 1 RWMS as Scientific Object E1–E6 solved; Part 2 Robot Motion Problem & Description Logics E7–E12 solved).
+
+### 4. [Assignment 4: Tutorial 4 – Physical Body-World System (The Physical Body)](Assignment4/)
+- **Submission Directory:** [`Assignment4/`](Assignment4/)
+- **Main Notebook:** [`Assignment4/L04_Physical_Body_Tutorial.ipynb`](Assignment4/L04_Physical_Body_Tutorial.ipynb)
+- **Python Script:** [`Assignment4/assignment4_solutions.py`](Assignment4/assignment4_solutions.py)
+- **Detailed Overview:** [`Assignment4/README.md`](Assignment4/README.md)
+- **Status:** Complete (Part 1 Mechanics & Control E1–E4; Part 2 Kinematics, Jacobian & Singularity E5–E8; Part 3 Planar Dynamics E9–E11; Part 4 Grasping, Compliance & Wrench Transmission E12–E15).
