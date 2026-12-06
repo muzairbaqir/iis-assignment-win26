@@ -43,6 +43,4 @@ This folder contains my solutions for **Tutorial 4**, covering basic mechanics a
 | [`assignment4_solutions.py`](assignment4_solutions.py) | Python program computing all numerical solutions for Parts 2–4 and generating the analysis figure. |
 | [`assignment4_analysis.png`](assignment4_analysis.png) | Summary figure showing the E6/E8 arm poses, dry vs. wet grip corridor, and joint torques. |
 | [`tutorial4_2d_mobile_manipulator.png`](tutorial4_2d_mobile_manipulator.png) | Setup schematic for Parts 2–4. |
-| [`slides4.pdf`](slides4.pdf) | Lecture 4 slides. |
-| [`student-chapter4.pdf`](student-chapter4.pdf) | Lecture 4 student chapter. |
 | [`README.md`](README.md) | Overview of the directory contents. |
